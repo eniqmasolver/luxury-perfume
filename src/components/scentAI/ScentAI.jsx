@@ -133,7 +133,7 @@ export default function ScentAI({ open, onClose }) {
       id="scent-ai"
       className={`fixed z-50 flex flex-col overflow-hidden border border-gold-400/25 bg-ink-950/98 shadow-[0_20px_60px_rgba(0,0,0,0.8)] backdrop-blur transition-all duration-300 ${
         open
-          ? 'inset-x-3 bottom-3 top-16 sm:inset-x-auto sm:bottom-6 sm:right-6 sm:h-[600px] sm:w-[400px]'
+          ? 'inset-x-2 bottom-[max(0.5rem,env(safe-area-inset-bottom))] top-[max(4.5rem,env(safe-area-inset-top))] w-auto max-w-[calc(100vw-1rem)] sm:inset-x-auto sm:bottom-6 sm:right-6 sm:top-auto sm:h-[min(600px,calc(100dvh-3rem))] sm:w-[400px]'
           : 'pointer-events-none bottom-6 right-6 h-0 w-0 opacity-0'
       }`}
       aria-hidden={!open}

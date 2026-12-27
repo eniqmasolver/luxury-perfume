@@ -42,7 +42,10 @@ export function CartProvider({ children }) {
       return [...prev, { id, qty }];
     });
     const p = getProduct(id);
-    if (p) setToast(`${p.name} added to your cart`);
+    if (p) {
+      setToast(null);
+      window.setTimeout(() => setToast(`${p.name} added to your cart`), 0);
+    }
   };
 
   const removeItem = (id) =>

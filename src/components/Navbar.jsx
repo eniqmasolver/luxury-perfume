@@ -4,11 +4,11 @@ import { ShoppingBag, Menu, X, Sparkles, Search } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 const links = [
-  { to: '/', label: 'Home' },
-  { to: '/shop', label: 'Shop' },
-  { to: '/shop?cat=Men', label: 'Men' },
-  { to: '/shop?cat=Women', label: 'Women' },
+  { to: '/shop', label: 'Shop All' },
+  { to: '/shop?cat=Men', label: 'For Him' },
+  { to: '/shop?cat=Women', label: 'For Her' },
   { to: '/shop?cat=Unisex', label: 'Unisex' },
+  { to: '/shop?sort=new', label: 'New Arrivals' },
 ];
 
 export default function Navbar() {
@@ -37,9 +37,9 @@ export default function Navbar() {
           : 'bg-gradient-to-b from-ink-950/90 to-transparent'
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:h-20 md:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-5 md:h-20 md:px-8">
         <Link to="/" className="flex items-center gap-2">
-          <span className="font-serif text-2xl font-semibold tracking-wide text-white">
+          <span className="font-serif text-xl font-semibold tracking-wide text-white sm:text-2xl">
             Blabli<span className="text-gold-400">&amp;</span>Blu
           </span>
           <span className="mt-1 hidden text-[9px] uppercase tracking-[0.4em] text-gold-400 sm:block">
@@ -47,10 +47,10 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-5 xl:gap-7 lg:flex">
           {links.map((l) => (
             <NavLink
-              key={l.to}
+              key={l.label}
               to={l.to}
               className={({ isActive }) =>
                 `${navCls} ${
@@ -99,7 +99,7 @@ export default function Navbar() {
         <div className="animate-fade border-t border-white/5 bg-ink-950/98 px-5 py-4 backdrop-blur lg:hidden">
           {links.map((l) => (
             <Link
-              key={l.to}
+              key={l.label}
               to={l.to}
               className="block py-3 text-xs uppercase tracking-[0.3em] text-neutral-300 transition-colors hover:text-gold-300"
             >

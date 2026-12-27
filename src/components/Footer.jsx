@@ -46,8 +46,8 @@ export default function Footer() {
           <ul className="mt-5 space-y-3 text-sm text-neutral-400">
             <li><Link className="transition-colors hover:text-gold-300" to="/">Our Story</Link></li>
             <li><Link className="transition-colors hover:text-gold-300" to="/#scent-ai">Scent AI</Link></li>
-            <li><a className="transition-colors hover:text-gold-300" href="#">Journal</a></li>
-            <li><a className="transition-colors hover:text-gold-300" href="#">Careers</a></li>
+            <li><Link className="transition-colors hover:text-gold-300" to="/#faqs">FAQs</Link></li>
+            <li><Link className="transition-colors hover:text-gold-300" to="/shop?sort=new">New Arrivals</Link></li>
           </ul>
         </div>
 

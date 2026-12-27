@@ -39,7 +39,7 @@ export default function ProductCard({ product }) {
         </span>
       </Link>
 
-      <div className="flex flex-1 flex-col gap-0.5 p-3 sm:gap-1 sm:p-4">
+      <div className="flex min-w-0 flex-1 flex-col gap-0.5 p-2.5 sm:gap-1 sm:p-4">
         <div className="flex items-center gap-1 text-[11px] text-gold-400 sm:text-xs">
           <Star size={11} fill="currentColor" strokeWidth={0} className="sm:hidden" />
           <Star size={12} fill="currentColor" strokeWidth={0} className="hidden sm:block" />
@@ -49,18 +49,18 @@ export default function ProductCard({ product }) {
           </span>
         </div>
         <Link to={`/product/${product.id}`}>
-          <h3 className="font-serif text-lg font-medium leading-tight text-white transition-colors group-hover:text-gold-300 sm:text-xl">
+          <h3 className="break-words font-serif text-base font-medium leading-tight text-white transition-colors group-hover:text-gold-300 sm:text-xl">
             {product.name}
           </h3>
         </Link>
         <p className="line-clamp-2 text-[11px] leading-snug text-neutral-500 sm:line-clamp-1 sm:text-xs">{product.tagline}</p>
-        <div className="mt-auto flex items-center justify-between gap-2 pt-2 sm:pt-3">
+        <div className="mt-auto flex items-center justify-between gap-1.5 pt-2 sm:gap-2 sm:pt-3">
           <div className="min-w-0">
             <span className="text-sm font-medium text-gold-300 sm:text-base">
               {formatINR(product.price)}
             </span>
             {product.oldPrice && (
-              <span className="ml-1.5 text-[11px] text-neutral-600 line-through sm:ml-2 sm:text-xs">
+              <span className="ml-1 text-[10px] text-neutral-600 line-through sm:ml-2 sm:text-xs">
                 {formatINR(product.oldPrice)}
               </span>
             )}

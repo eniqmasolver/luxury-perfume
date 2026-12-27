@@ -28,7 +28,7 @@ export default function ChatLauncher() {
       <button
         onClick={() => setOpen(!open)}
         aria-label={open ? 'Close Scent AI' : 'Open Scent AI'}
-        className={`group fixed bottom-6 right-6 z-50 flex items-center gap-3 overflow-hidden rounded-full bg-gold-400 py-3.5 pl-4 pr-5 text-ink-950 shadow-[0_10px_40px_rgba(217,174,61,0.35)] transition-all duration-300 hover:bg-gold-300 active:scale-95 ${
+        className={`group fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] z-50 flex items-center gap-3 overflow-hidden rounded-full bg-gold-400 py-3 pl-4 pr-5 text-ink-950 shadow-[0_10px_40px_rgba(217,174,61,0.35)] transition-all duration-300 hover:bg-gold-300 active:scale-95 sm:bottom-6 sm:right-6 sm:py-3.5 ${
           open ? 'pointer-events-none scale-0 opacity-0' : ''
         }`}
       >
